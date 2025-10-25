@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="default.css">
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <nav class="top_navbar">
+      <div class="left"><input type="text" placeholder="Search.."></div>
+      <div class="right">
+        <div class="notif_popup" id="myNotif">
+          <button>🔔</button>
+          <div class="notif_content">
+            <p>Notification 1</p>
+            <p>Notification 2</p>
+            <p>Notification 3</p>
+          </div>
+        </div>
+        <button>Log Out</button>
+      </div>
+    </nav>
+
+    <div id="colapseSideNav" class="sidenav">
+      <a href="landing_page.html"><span class="icon">🏠</span>Landing Page</a>
+      <a href="db_customer.html"><span class="icon">📂</span>DB Customer</a>
+      <a href="sales.html"><span class="icon">📈</span>Sales Progress</a>
+      <a href="reports.html"><span class="icon">📊</span>Reports</a>
+      <a href="budget.html"><span class="icon">💰</span>Budgeting</a>
+      <a href="pipeline.html"><span class="icon">⏰</span>Pipeline</a>
+      <a href=""><span class="icon">👤</span>Admin Page</a>
+    </div>
+
+    <div>
+      <div class="dashboard_cards">
+        <div class="card">Total Budget<br><strong>$120,000</strong></div>
+        <div class="card">Total Spent<br><strong>$85,000</strong></div>
+        <div class="card">Remaining<br><strong>$35,000</strong></div>
+        <div class="card">Profit Margin<br><strong>28%</strong></div>
+      </div>
+
+      <div class="charts">
+        <div class="chart_box" style="width: 400px;">
+          <h3>Revenue vs (?) Spending</h3>
+          <div class="chart_placeholder"></div>
+        </div>
+        <div class="chart_box" style="width: 400px;">
+          <h3>Expenses by Category</h3>
+          <div class="chart_placeholder"></div>
+        </div>
+      </div>
+
+      <div class="table_container" style="margin-top:40px; width:90%;">
+        <table class="hundred_width">
+          <thead>
+            <tr>
+              <th>Company</th>
+              <th>Revenue</th>
+              <th>Available budget</th>
+              <th>Budget Allowed</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Company a</td>
+              <td>20,100,000</td>
+              <td>18,230,000</td>
+              <td>+2,000,000</td>
+              <td style="color:green;">eligible</td>
+            </tr>
+            <tr>
+              <td>Company b</td>
+              <td>50,000,000</td>
+              <td>55,000,000</td>
+              <td>-5,000,000</td>
+              <td style="color:red;">ineligible</td>
+            </tr>
+            <tr>
+              <td>Company d</td>
+              <td>32,300,000</td>
+              <td>28,000,000</td>
+              <td>+4,000,000</td>
+              <td style="color:green;">eligible</td>
+            </tr>
+            <tr>
+              <td>Company C</td>
+              <td>10,000,000</td>
+              <td>5,000,000</td>
+              <td>+5,000,000</td>
+              <td style="color:green;">eligible</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </body>
+</html>
+
